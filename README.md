@@ -2,6 +2,13 @@
 
 **Your code. A fresh start.** A free, client-side GitHub repository cleaner and analyzer. Paste a public repo URL, pick the files you want, and download a clean ZIP with no Git history.
 
+## Video Demonstration
+
+
+https://github.com/user-attachments/assets/9f8be7f7-28d4-43f1-8103-60465a4077c1
+
+
+
 ## Features
 - Strict `github.com` URL validation, default-branch detection, file tree via GitHub's REST API
 - File explorer with file/folder checkboxes, search, select/deselect all
