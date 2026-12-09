@@ -14,13 +14,15 @@ import { analyzeRepo } from './services/analyzer'
 import { DEFAULT_RULES, LEGAL, isIncluded } from './services/cleanup'
 import type { Analysis, Repo } from './types'
 
+const wallpaperUrl = (file: string) => `${import.meta.env.BASE_URL}${file}`
+
 const WALLPAPERS = [
-  { src: '/Wallpaper1.jpg', theme: 'dark' },
-  { src: '/Wallpaper2.jpg', theme: 'dark' },
-  { src: '/Wallpaper3.jpg', theme: 'dark' },
-  { src: '/Wallpaper4.jpg', theme: 'dark' },
-  { src: '/Wallpaper5.jpg', theme: 'dark' },
-  { src: '/Wallpaper6.jpg', theme: 'dark' },
+  { src: wallpaperUrl('Wallpaper1.jpg'), theme: 'dark' },
+  { src: wallpaperUrl('Wallpaper2.jpg'), theme: 'dark' },
+  { src: wallpaperUrl('Wallpaper3.jpg'), theme: 'dark' },
+  { src: wallpaperUrl('Wallpaper4.jpg'), theme: 'dark' },
+  { src: wallpaperUrl('Wallpaper5.jpg'), theme: 'dark' },
+  { src: wallpaperUrl('Wallpaper6.jpg'), theme: 'dark' },
 ] as const
 
 export default function App() {
